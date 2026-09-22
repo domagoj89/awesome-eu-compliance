@@ -37,6 +37,7 @@
 
 ## Standards and free tools
 
+- [Allowly Hiring Evidence](https://allowly.ai/docs/solutions/hiring/) - Deterministic policy evaluation and review records for structured employment screening, with a self-serve free tier. Its [regulatory context](https://allowly.ai/solutions/hiring/regulatory-context/) explains where the evidence can support review and what it does not prove.
 - [axe DevTools (free browser extension)](https://www.deque.com/axe/)
 - [WAVE (free page checker)](https://wave.webaim.org/)
 - [Overlay Fact Sheet (why widgets alone are not compliance)](https://overlayfactsheet.com/)
