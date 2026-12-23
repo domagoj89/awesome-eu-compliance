@@ -42,6 +42,7 @@
 - [Overlay Fact Sheet (why widgets alone are not compliance)](https://overlayfactsheet.com/)
 - [ISO/IEC 27001 (information security management)](https://www.iso.org/standard/27001)
 - [ISO/IEC 42001 (AI management systems)](https://www.iso.org/standard/42001)
+- [NeoMundi Evidence Verify (free offline checker for AI measurement archives)](https://github.com/neomundi-io/neomundi-evidence-gateway)
 
 ## Interactive tools by the maintainer
 
